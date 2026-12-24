@@ -43,6 +43,8 @@ MUTAG, PTC-MR, DHFR, PROTEINS, D&D, REDDIT-B, AIDS, NCI1, FRANKENSTEIN, AirGraph
 ```
 🔥 **AirGraph**: A Large-Scale Imbalanced Air Pollution Graph Dataset
 
+[AirGraph Dataset (2021–2023)](data/AirGraph/2021-2023/) · [Daily distribution figure](figs/AirGraph_2021_2023.png). We could not locate the original data copy and have reconstructed this version for reference.
+
 <div align="center">
 <img src="figs/AirGraph.png" width=100% ></img> 
 </div>
